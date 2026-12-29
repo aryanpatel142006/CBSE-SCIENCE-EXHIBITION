@@ -1,7 +1,8 @@
+import os
 import mysql.connector as my
 def new_questions(password):
     if password=='bhavans':
-        a=my.connect(host='localhost',user='root',passwd='Aryan@123',database='csproject_bhavans')
+        a=my.connect(host='localhost',user='root',passwd=os.environ.get('MYSQL_PASSWORD',''),database='csproject_bhavans')
         c=a.cursor()
         for i in range(int(input('NUMBER OF QUESTIONS : '))):
             q=input('QUESTION '+str(i+1)+" : ")
@@ -24,7 +25,7 @@ else:
     v2=input('ENTER PASSWORD : ')
     new_questions(v2)
 questions=[]
-a=my.connect(host='localhost',user='root',passwd='Aryan@123',database='csproject_bhavans')
+a=my.connect(host='localhost',user='root',passwd=os.environ.get('MYSQL_PASSWORD',''),database='csproject_bhavans')
 c=a.cursor()
 c.execute('select * from questions')
 for i in c:
