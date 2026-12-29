@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/Tkinter-3776ab?style=flat-square" alt="Tkinter">
 </p>
 
-<img src="docs/images/banner.webp" width="80%" alt="VoxIQ: Adaptive Accessibility Assessment">
+<p><img src="docs/images/banner.webp" width="80%" alt="VoxIQ: Adaptive Accessibility Assessment"></p>
 
 <sub>
 <a href="#the-problem">The problem</a> &nbsp;·&nbsp;
